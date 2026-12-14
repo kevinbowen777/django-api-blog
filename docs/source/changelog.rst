@@ -27,6 +27,22 @@ with advance notice in the **Deprecations** section of releases.
 
 .. towncrier release notes start
 
+django-api-blog 0.3.11 (2026-12-14)
+===================================
+
+New features
+------------
+
+-  (`#634 <https://github.com/kevinbowen777/django-api-blog/issues/634>`_): Upgrade Django to 6.1.4
+
+-  (`#634 <https://github.com/kevinbowen777/django-api-blog/issues/634>`_): Add support for Python 3.15
+
+
+Security updated
+----------------
+
+-  (`#631 <https://github.com/kevinbowen777/django-api-blog/issues/631>`_): Rewrite GitHub actions with zizmor remediation
+
 django-api-blog 0.3.10 (2026-11-16)
 ===================================
 
